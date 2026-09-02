@@ -4,7 +4,6 @@
 
 ## 👥 Integrantes
 - **Grupo:** NexusVerde Group
-- **RM / Integrantes:** [Seu Nome / RM]
 
 ---
 
@@ -119,10 +118,4 @@ az container create \
 ```
 
 ```
-  "dataHora": "2026-09-01T21:50:30",
-  "descricao": "Queda drástica na cobertura vegetal identificada por satélite",
-  "nivelRisco": "ALTO",
-  "tipoAlerta": "DESMATAMENTO",
-  "monitoramentoId": 1
-}
   
